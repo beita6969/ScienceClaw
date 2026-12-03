@@ -1619,8 +1619,8 @@ Talk 模式（macOS/iOS/Android）的默认值。语音 ID 在未设置时回退
   talk: {
     voiceId: "elevenlabs_voice_id",
     voiceAliases: {
-      Clawd: "EXAVITQu4vr4xnSDxMaL",
-      Roger: "CwhRBWXzGAHq8TQ4Fs17",
+      Clawd: "OZ0L6eISlOejga3XjDFt",
+      Roger: "gOupLcAkjEnguROwi4oS",
     },
     modelId: "eleven_v3",
     outputFormat: "mp3_44100_128",

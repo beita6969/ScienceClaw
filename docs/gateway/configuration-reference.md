@@ -1657,8 +1657,8 @@ Defaults for Talk mode (macOS/iOS/Android).
   talk: {
     voiceId: "elevenlabs_voice_id",
     voiceAliases: {
-      Clawd: "EXAVITQu4vr4xnSDxMaL",
-      Roger: "CwhRBWXzGAHq8TQ4Fs17",
+      Clawd: "OZ0L6eISlOejga3XjDFt",
+      Roger: "gOupLcAkjEnguROwi4oS",
     },
     modelId: "eleven_v3",
     outputFormat: "mp3_44100_128",
